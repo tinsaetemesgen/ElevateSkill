@@ -1,0 +1,104 @@
+/* Simple stylesheet for Week3 Exercise */
+:root {
+	--bg: #f6f8fb;
+	--card: #ffffff;
+	--muted: #6b7280;
+	--accent: #2563eb;
+	--radius: 8px;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+	margin: 0;
+	font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	background: var(--bg);
+	color: #111827;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	line-height: 1.45;
+}
+
+header {
+	background: linear-gradient(90deg, rgba(37,99,235,0.95), rgba(59,130,246,0.95));
+	color: white;
+	padding: 0.8rem 1rem;
+}
+
+nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+}
+
+nav li { display: inline; }
+nav a { color: white; text-decoration: none; font-weight: 600; }
+
+main {
+	max-width: 900px;
+	margin: 2rem auto;
+	padding: 1.25rem;
+	background: var(--card);
+	border-radius: var(--radius);
+	box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+}
+
+h1 { margin-top: 0; font-size: 1.6rem; }
+p { color: var(--muted); }
+
+form {
+	margin-top: 1rem;
+	display: grid;
+	gap: 0.6rem;
+}
+
+label { font-size: 0.95rem; color: #111827; }
+
+input[type="text"],
+input[type="email"],
+input[type="submit"] {
+	font: inherit;
+}
+
+input[type="text"], input[type="email"] {
+	width: 100%;
+	padding: 0.6rem 0.75rem;
+	border: 1px solid #e6edf3;
+	border-radius: 6px;
+	background: #fff;
+}
+
+input[type="text"]:focus, input[type="email"]:focus {
+	outline: 2px solid rgba(37,99,235,0.15);
+	border-color: var(--accent);
+}
+
+input[type="submit"] {
+	width: fit-content;
+	padding: 0.6rem 1rem;
+	background: var(--accent);
+	color: white;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+	margin-top: 0.5rem;
+	box-shadow: 0 6px 14px rgba(37,99,235,0.12);
+}
+
+input[type="submit"]:hover {
+	transform: translateY(-1px);
+}
+
+/* Small adjustments for layout */
+@media (max-width: 640px) {
+	nav ul { flex-direction: column; gap: 0.35rem; align-items: flex-start; }
+	main { margin: 1rem; padding: 1rem; }
+}
+
+/* Accessibility helpers */
+label[for] { display: block; }
+
+/* End of stylesheet */

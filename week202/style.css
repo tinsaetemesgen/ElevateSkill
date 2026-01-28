@@ -1,0 +1,16 @@
+.container {
+    width: 100%;
+    display: flex;  
+    gap: 30px;
+    border: 1px solid #000;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.item {
+    background-color: lightblue;
+    padding: 20px;
+    border: 1px solid #000;
+}
+
